@@ -14,6 +14,11 @@ export const siteConfig = {
     { label: "Experience", value: "2 yrs" },
     { label: "Tech Stack", value: "5+" },
   ],
+  // GoatCounter (https://www.goatcounter.com): sign up, choose a site code (the part before
+  // ".goatcounter.com"), and paste it below. Leave empty to disable analytics.
+  analytics: {
+    goatCounterCode: "manuelyosia",
+  },
   // Web3Forms (https://web3forms.com): enter your email there to get a free access key,
   // then paste it below. The key is safe to be public; messages are sent to the email you registered.
   contactForm: {
