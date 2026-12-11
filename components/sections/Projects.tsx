@@ -1,5 +1,6 @@
 import React from 'react';
 import { projects } from '@/data/projects';
+import { siteConfig } from '@/data/siteConfig';
 
 const Projects = () => {
   return (
@@ -11,8 +12,8 @@ const Projects = () => {
             <span className="text-primary font-bold tracking-[0.2em] uppercase text-sm">Portfolio</span>
             <h2 className="text-4xl md:text-5xl font-bold mt-2 tracking-tight">Selected Works.</h2>
           </div>
-          <a href="#" className="text-primary-container font-semibold flex items-center gap-2 group text-sm">
-            Explore all projects
+          <a href={siteConfig.socials.github} target="_blank" rel="noopener noreferrer" className="text-primary-container font-semibold flex items-center gap-2 group text-sm">
+            Explore more on GitHub
             <span className="material-symbols-outlined group-hover:translate-x-1.5 transition-transform text-lg">arrow_forward</span>
           </a>
         </div>
@@ -22,18 +23,27 @@ const Projects = () => {
           {projects.map((project, index) => (
             <div key={index} className="project-card group bg-surface-container rounded-2xl overflow-hidden ghost-border">
               <div className="aspect-video bg-surface-container-lowest relative overflow-hidden">
-                {/* Placeholder project image */}
-                <div className="w-full h-full flex items-center justify-center lume-glow-card">
-                  <div className="text-center space-y-3">
-                    <div className="w-16 h-16 mx-auto rounded-2xl bg-primary-container/20 flex items-center justify-center border border-primary-container/20">
-                      <span className="material-symbols-outlined text-3xl text-primary-container">{project.icon}</span>
+                {project.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={project.image}
+                    alt={`${project.title} screenshot`}
+                    className="w-full h-full object-cover object-top"
+                  />
+                ) : (
+                  /* Placeholder project image */
+                  <div className="w-full h-full flex items-center justify-center lume-glow-card">
+                    <div className="text-center space-y-3">
+                      <div className="w-16 h-16 mx-auto rounded-2xl bg-primary-container/20 flex items-center justify-center border border-primary-container/20">
+                        <span className="material-symbols-outlined text-3xl text-primary-container">{project.icon}</span>
+                      </div>
+                      <p className="text-xs text-outline uppercase tracking-widest">Project Screenshot</p>
                     </div>
-                    <p className="text-xs text-outline uppercase tracking-widest">Project Screenshot</p>
                   </div>
-                </div>
+                )}
                 {/* Live badge */}
                 {project.isLive && (
-                  <div className="absolute top-4 left-4 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-tertiary/15 border border-tertiary/25">
+                  <div className="absolute top-4 left-4 flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/70 backdrop-blur-sm border border-tertiary/40">
                     <span className="w-1.5 h-1.5 rounded-full bg-tertiary pulse-dot"></span>
                     <span className="text-[10px] font-semibold uppercase tracking-widest text-tertiary">Live</span>
                   </div>

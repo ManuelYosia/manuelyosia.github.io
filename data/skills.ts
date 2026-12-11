@@ -7,21 +7,21 @@ export interface SkillCategory {
 
 export const skillCategories: SkillCategory[] = [
   {
-    title: "Frontend",
-    description: "Building pixel-perfect, responsive interfaces",
+    title: "Quality Engineering",
+    description: "Making sure software works the way the business expects",
+    icon: "fact_check",
+    skills: ["Test Case Design", "Jira", "Business Process Mapping", "Manual, Regression & SIT Testing", "End-to-End Testing"],
+  },
+  {
+    title: "Development",
+    description: "Building responsive interfaces and data-driven apps",
     icon: "layers",
-    skills: ["React & Next.js", "Tailwind CSS", "TypeScript", "HTML & CSS", "JavaScript"],
+    skills: ["JavaScript", "React & Next.js", "PHP", "MySQL", "HTML & CSS"],
   },
   {
-    title: "Backend",
-    description: "Designing scalable APIs and data systems",
-    icon: "database",
-    skills: ["Node.js", "PostgreSQL", "PHP", "MySQL", "REST API"],
-  },
-  {
-    title: "Tools",
+    title: "Tools & Languages",
     description: "The environment powering my workflow",
     icon: "construction",
-    skills: ["Git & GitHub", "Figma", "Docker", "Supabase", "Postman", "Vite"],
+    skills: ["AWS", "Git & GitHub", "Teamwork", "English", "Mandarin"],
   },
 ];

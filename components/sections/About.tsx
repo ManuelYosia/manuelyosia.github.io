@@ -9,12 +9,13 @@ const About = () => {
         <div className="relative group order-2 md:order-1">
           <div className="absolute -inset-4 bg-primary/8 rounded-2xl blur-2xl group-hover:bg-primary/15 transition-all duration-700 pointer-events-none"></div>
           <div className="relative lume-glow-card rounded-2xl overflow-hidden ghost-border">
-            {/* Placeholder portrait */}
-            <div className="aspect-square bg-surface-container-lowest flex flex-col items-center justify-center gap-4">
-              <div className="w-32 h-32 rounded-full bg-primary-container/20 flex items-center justify-center border border-primary-container/20">
-                <span className="material-symbols-outlined text-7xl text-primary-container/60">person</span>
-              </div>
-              <p className="text-xs text-outline uppercase tracking-widest">Your Photo Here</p>
+            <div className="aspect-square bg-surface-container-lowest">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/assets/images/profile.jpg"
+                alt="Portrait of Manuel"
+                className="w-full h-full object-cover object-[center_30%]"
+              />
             </div>
           </div>
         </div>

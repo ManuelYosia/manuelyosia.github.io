@@ -22,7 +22,7 @@ const Hero = () => {
 
         {/* Sub */}
         <p className="animate-fade-up delay-200 text-lg md:text-xl text-on-surface-variant leading-relaxed max-w-2xl font-light">
-          Designing and engineering high-performance digital experiences with a focus on clean architecture and technical elegance.
+          Computer Science graduate with hands-on experience in software quality and web development, passionate about test automation and AI-assisted development.
         </p>
 
         {/* CTAs */}
